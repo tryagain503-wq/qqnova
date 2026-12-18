@@ -1,0 +1,13 @@
+pypdfium2>=4.30.0
+streamlit[auth]>=1.49.0
+python-dotenv
+google-api-python-client
+google-auth-oauthlib
+gspread
+pdfplumber
+python-docx
+striprtf
+pandas
+pillow
+openpyxl
+pytest

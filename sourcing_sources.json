@@ -1,0 +1,13 @@
+{
+  "sources": [
+    {
+      "name": "LinkedIn group 40992319",
+      "platform": "LinkedIn",
+      "url": "https://www.linkedin.com/groups/40992319/",
+      "note": "Members-only LinkedIn group. Open it while signed in, review the posts and comments, and ask anyone interested to send their CV with consent. Save each CV into CV/<position folder>/ so the dashboard picks it up; do not copy profile data into the tracker.",
+      "reach_plan": "Post role-relevant hiring updates in batches: review engagement during the first two hours, reply to real candidate comments, send the Tally application link by DM only to people who engage, and repeat no caption within one week.",
+      "post_approval_required": true,
+      "positions": []
+    }
+  ]
+}

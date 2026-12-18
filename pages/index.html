@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
+  <title>Marathon Myanmar - Recruitment Dashboard</title>
+  <style>
+    :root{--navy:#102a43;--blue:#1d4ed8;--ink:#1f2937;--muted:#64748b;--line:#e2e8f0;--canvas:#f4f7fb;--white:#fff}
+    *{box-sizing:border-box} body{margin:0;font-family:Inter,"Segoe UI",Arial,sans-serif;background:var(--canvas);color:var(--ink)}
+    .shell{min-height:100vh;display:grid;grid-template-columns:238px 1fr}
+    aside{background:var(--navy);color:white;padding:26px 18px}
+    .brand{display:flex;align-items:center;gap:10px;margin:0 8px 30px}
+    .brand-mark{width:38px;height:38px;border-radius:10px;display:grid;place-items:center;background:#38bdf8;color:var(--navy);font-weight:800}
+    .brand strong{display:block;font-size:15px}.brand span{display:block;color:#b9c8da;font-size:12px;margin-top:2px}
+    nav a{display:block;color:#dbe7f3;text-decoration:none;padding:11px 12px;border-radius:8px;margin:4px 0;font-size:14px} nav a.active,nav a:hover{background:rgba(255,255,255,.11);color:white}
+    main{padding:28px 34px 46px}.topbar{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:24px}
+    h1{margin:0;font-size:27px;color:var(--navy)}.updated{color:var(--muted);font-size:13px;margin-top:5px}
+    .actions{display:flex;gap:10px}.button{border:0;border-radius:8px;padding:10px 14px;font-weight:700;text-decoration:none}
+    .button.primary{background:var(--blue);color:white}.button.secondary{background:white;color:var(--navy);border:1px solid var(--line)}
+    .metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:20px}
+    .metric{background:white;border:1px solid var(--line);border-radius:12px;padding:18px;box-shadow:0 4px 16px rgba(15,23,42,.03)}
+    .metric-label{color:var(--muted);font-size:13px}.metric-value{color:var(--navy);font-size:28px;font-weight:800;margin-top:8px}
+    .grid{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(260px,.7fr);gap:16px}
+    .card{background:white;border:1px solid var(--line);border-radius:12px;box-shadow:0 4px 16px rgba(15,23,42,.03)}
+    .card-header{display:flex;justify-content:space-between;align-items:center;padding:16px 18px;border-bottom:1px solid var(--line)}
+    .card-header h2{margin:0;font-size:16px;color:var(--navy)}.search{width:220px;border:1px solid var(--line);border-radius:8px;padding:8px 10px}
+    table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:13px 18px;border-bottom:1px solid #edf2f7;font-size:13px}
+    th{color:var(--muted);font-weight:700;background:#fbfcfe}td strong{color:var(--navy)}
+    .count{display:inline-grid;min-width:32px;height:26px;place-items:center;border-radius:7px;background:#dbeafe;color:#1e40af;font-weight:800}
+    .status{display:inline-flex;align-items:center;gap:6px;color:#15803d;font-weight:700}.status:before{content:"";width:7px;height:7px;border-radius:50%;background:#22c55e}
+    .apply-card{background:linear-gradient(145deg,#102a43,#1d4ed8);color:white;border:0}.card-body{padding:18px}.apply-card p{color:#dbeafe;line-height:1.6}
+    .apply-card a{display:block;text-align:center;background:white;color:#1e3a8a;text-decoration:none;padding:11px;border-radius:8px;font-weight:800}.apply-card .email{background:transparent;color:#dbeafe;text-align:left;padding:12px 0 0}
+    .mobile-nav{display:none}
+    .hidden{display:none}
+    a:focus-visible,input:focus-visible{outline:3px solid #38bdf8;outline-offset:2px}
+    section[id]{scroll-margin-top:16px}
+    @media(max-width:980px){.shell{grid-template-columns:72px 1fr}aside{padding:20px 10px}.brand div:last-child,aside nav a span{display:none}aside nav a{text-align:center}.grid{grid-template-columns:1fr}.metrics{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:640px){.shell{display:block}aside{display:none}main{padding:20px 14px}.topbar{align-items:flex-start;flex-direction:column}.actions{display:flex;width:100%}.actions .button{flex:1;padding:11px 8px;text-align:center}.mobile-nav{display:flex;gap:8px;overflow-x:auto;margin:0 0 16px}.mobile-nav a{flex:none;background:white;border:1px solid var(--line);border-radius:8px;color:var(--navy);padding:10px 12px;text-decoration:none;font-size:14px}.metrics{grid-template-columns:1fr 1fr}.card-header{gap:10px}.search{width:150px}}
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <aside>
+      <div class="brand"><div class="brand-mark">M</div><div><strong>Marathon Myanmar</strong><span>Recruitment</span></div></div>
+      <nav><a class="active" href="#">Overview</a><a href="#vacancies">Vacancies</a><a href="#apply">Applications</a></nav>
+    </aside>
+    <main>
+      <div class="topbar">
+        <div><h1>Recruitment Dashboard</h1><div class="updated">Prepared 4 December 2026 · 31 open positions</div></div>
+        <div class="actions"><a class="button secondary" href="mailto:zinminhtet@marathonmyanmar.com">Contact HR</a><a class="button primary" id="applyNow" href="https://tally.so/r/LDWAN1" rel="noopener">Apply now</a></div>
+      </div>
+      <nav class="mobile-nav" aria-label="Dashboard sections"><a href="#">Overview</a><a href="#vacancies">Vacancies</a><a href="#apply">Applications</a></nav>
+      <section class="metrics">
+        <div class="metric"><div class="metric-label">Open positions</div><div class="metric-value">31</div></div>
+        <div class="metric"><div class="metric-label">Position types</div><div class="metric-value">15</div></div>
+        <div class="metric"><div class="metric-label">Departments</div><div class="metric-value">6</div></div>
+        <div class="metric"><div class="metric-label">Application channel</div><div class="metric-value">Tally</div></div>
+      </section>
+      <section class="grid">
+        <div class="card" id="vacancies">
+          <div class="card-header"><h2>Current vacancies</h2><input class="search" id="vacancySearch" type="search" placeholder="Search position"></div>
+          <div style="overflow-x:auto"><table><thead><tr><th>Department</th><th>Position</th><th>Open posts</th><th>Status</th></tr></thead><tbody id="vacancyRows">
+            <tr><td>Shwe Zay</td><td><strong>Cashier</strong></td><td><span class="count">5</span></td><td><span class="status">Open</span></td></tr>
+            <tr><td>BD</td><td><strong>Executive Secretary</strong></td><td><span class="count">2</span></td><td><span class="status">Open</span></td></tr>
+            <tr><td>Finance</td><td><strong>Junior Accountant</strong></td><td><span class="count">3</span></td><td><span class="status">Open</span></td></tr>
+            <tr><td>Shwe Zay</td><td><strong>Senior Purchaser</strong></td><td><span class="count">1</span></td><td><span class="status">Open</span></td></tr>
+            <tr><td>Shwe Zay</td><td><strong>Junior Purchaser</strong></td><td><span class="count">2</span></td><td><span class="status">Open</span></td></tr>
+            <tr><td>Shwe Zay</td><td><strong>Store Supervisor</strong></td><td><span class="count">3</span></td><td><span class="status">Open</span></td></tr>
+            <tr><td>Nay Pyi Taw / Mandalay</td><td><strong>Regional Accountant</strong></td><td><span class="count">2</span></td><td><span class="status">Open</span></td></tr>
+            <tr><td>Admin & HR</td><td><strong>Driver</strong></td><td><span class="count">3</span></td><td><span class="status">Open</span></td></tr>
+            <tr><td>Admin & HR</td><td><strong>HR Intern</strong></td><td><span class="count">1</span></td><td><span class="status">Open</span></td></tr>
+            <tr><td>M-Trading</td><td><strong>Procurement Manager</strong></td><td><span class="count">1</span></td><td><span class="status">Open</span></td></tr>
+            <tr><td>M-Trading</td><td><strong>Assistant Manager (Business Operations)</strong></td><td><span class="count">1</span></td><td><span class="status">Open</span></td></tr>
+            <tr><td>M-Kitchen</td><td><strong>Delivery Hero</strong></td><td><span class="count">3</span></td><td><span class="status">Open</span></td></tr>
+            <tr><td>Admin & HR</td><td><strong>General Worker</strong></td><td><span class="count">1</span></td><td><span class="status">Open</span></td></tr>
+            <tr><td>Finance</td><td><strong>Finance Manager</strong></td><td><span class="count">2</span></td><td><span class="status">Open</span></td></tr>
+            <tr><td>M-Kitchen</td><td><strong>Fulfilment Associate</strong></td><td><span class="count">1</span></td><td><span class="status">Open</span></td></tr>
+          </tbody></table></div>
+        </div>
+        <div class="card apply-card" id="apply"><div class="card-body"><h2>Apply for a position</h2><p>Submit your CV and choose the position you are applying for.</p><a id="submitApplication" href="https://tally.so/r/LDWAN1" rel="noopener">Submit application</a><a class="email" href="mailto:zinminhtet@marathonmyanmar.com">zinminhtet@marathonmyanmar.com</a></div></div>
+      </section>
+    </main>
+  </div>
+  <script>
+    function openTally(event) {
+      event.preventDefault();
+      window.location.assign("https://tally.so/r/LDWAN1");
+    }
+    document.getElementById("applyNow").addEventListener("click", openTally);
+    document.getElementById("submitApplication").addEventListener("click", openTally);
+    const search=document.getElementById("vacancySearch");
+    search.addEventListener("input",()=>{const term=search.value.toLowerCase().trim();document.querySelectorAll("#vacancyRows tr").forEach(row=>row.classList.toggle("hidden",term&&!row.textContent.toLowerCase().includes(term)))});
+  </script>
+</body>
+</html>

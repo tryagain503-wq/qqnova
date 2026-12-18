@@ -1,0 +1,7 @@
+credentials.json
+token.json
+service_account.json
+.env
+*.pdf
+*.docx
+downloads/
